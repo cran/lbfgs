@@ -1,5 +1,4 @@
-useDynLib(lbfgs, .registration = TRUE)
-exportPattern("^[[:alpha:]]+")
+useDynLib(lbfgs)
 importFrom(Rcpp, evalCpp)
 importFrom("methods", "hasArg")
 
